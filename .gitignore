@@ -1,6 +1,7 @@
 # Folders
 certificates/
 webroot/
+node_modules/
 *.zip
 
 # Files
@@ -17,6 +18,8 @@ service.sh
 hyperion
 hyperion.c
 build_temp/
+package.json
+package-lock.json
 
 # System
 .DS_Store
